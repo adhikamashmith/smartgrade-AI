@@ -1,0 +1,9 @@
+1) What are the steps involved in designing effective visualizations?
+
+Answer
+The steps in designing effective visualization include mapping data to graphical attributes, selecting and modifying views, deciding how much data to show and maintaining good aestetics. Labels and color keys should also be added to help understanding. The designer must also think about the task like exploration or presentation. If mappings are not proper, the visualization may become confusing.
+
+2) What is meant by Information Density in visualization?
+
+Answer
+Information density refers to how much information is displayed in a visualization. If too little information is shown, it becomes gratutious graphics and wastes space. If too much information is displayed, it may cause confusion and difficulty in interpratation. So designer must balance between too much and too less information.
